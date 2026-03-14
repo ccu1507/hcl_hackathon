@@ -1,0 +1,189 @@
+{
+  "users": [
+    {
+      "id": "c20ee75f-7fec-4337-9424-4985ca2956ac",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "role": "admin",
+      "passwordHash": "4418d969475a7fa5ad738758a7955374:87c6a919effcc52a4a5f2dfab3fac53b358617e03468b967d3ba2261154ea52d958498703202a9eff2fad54f97ede7a0d67980d9a7a00ef049e765e12b8cca5b",
+      "createdAt": "2026-03-14T06:45:31.715Z"
+    },
+    {
+      "id": "c8c0abf1-f31b-4200-86ab-6c73aedfad08",
+      "name": "Regular User",
+      "email": "user@example.com",
+      "role": "user",
+      "passwordHash": "35435fe27bb205319c0435ef9903f1ef:6610c3eb2c6ce2fe9149724fc3a2e57a710f3302d2381ffd2c8f5a5f602d121d5aef259e3f63c23398a88f9605f4e1f00c2b079d29f681eb838508872eba5588",
+      "createdAt": "2026-03-14T06:45:31.715Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "aa5934aa-8188-4911-9df8-ccd271aaaf6c",
+      "name": "Burgers",
+      "description": "Fast moving burger products",
+      "logo": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600",
+      "createdAt": "2026-03-14T06:45:31.715Z",
+      "updatedAt": "2026-03-14T06:45:31.715Z"
+    },
+    {
+      "id": "570ffd37-67ee-49db-bb72-b5e6749cb3c5",
+      "name": "Pizza",
+      "description": "Stone baked pizza collection",
+      "logo": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600",
+      "createdAt": "2026-03-14T06:45:31.715Z",
+      "updatedAt": "2026-03-14T06:45:31.715Z"
+    },
+    {
+      "id": "3db1fc39-ff90-4b65-8f73-b17eac7fdc84",
+      "name": "Cold Drinks",
+      "description": "Refreshing beverages",
+      "logo": "https://images.unsplash.com/photo-1629203432180-71e9b3fd3f71?w=600",
+      "createdAt": "2026-03-14T06:45:31.715Z",
+      "updatedAt": "2026-03-14T06:45:31.715Z"
+    },
+    {
+      "id": "76e39554-fb6e-410e-9d5c-01f9c5dc8cf8",
+      "name": "Breads",
+      "description": "Daily fresh breads",
+      "logo": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600",
+      "createdAt": "2026-03-14T06:45:31.715Z",
+      "updatedAt": "2026-03-14T06:45:31.715Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "e7732d6c-6250-4b34-998f-e9da0db3accb",
+      "title": "Classic Burger",
+      "description": "Juicy grilled patty with lettuce and house sauce.",
+      "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=800",
+      "categoryId": "aa5934aa-8188-4911-9df8-ccd271aaaf6c",
+      "cost": 7.5,
+      "taxPercent": 5,
+      "stock": 60,
+      "addOns": [
+        {
+          "name": "Extra Cheese",
+          "price": 1.2
+        },
+        {
+          "name": "Bacon Strip",
+          "price": 1.8
+        }
+      ],
+      "comboOptions": [
+        {
+          "name": "Make it a Meal",
+          "extraPrice": 3.5
+        }
+      ],
+      "createdAt": "2026-03-14T06:45:31.715Z",
+      "updatedAt": "2026-03-14T06:45:31.715Z"
+    },
+    {
+      "id": "8d68b736-4564-4661-b174-469610d6412c",
+      "title": "Pepperoni Pizza Slice",
+      "description": "Thin crust slice loaded with pepperoni and mozzarella.",
+      "imageUrl": "https://images.unsplash.com/photo-1548365328-9f547fb0953b?w=800",
+      "categoryId": "570ffd37-67ee-49db-bb72-b5e6749cb3c5",
+      "cost": 4.25,
+      "taxPercent": 5,
+      "stock": 80,
+      "addOns": [
+        {
+          "name": "Extra Jalapenos",
+          "price": 0.9
+        }
+      ],
+      "comboOptions": [
+        {
+          "name": "Slice + Drink Combo",
+          "extraPrice": 2.25
+        }
+      ],
+      "createdAt": "2026-03-14T06:45:31.715Z",
+      "updatedAt": "2026-03-14T06:45:31.715Z"
+    },
+    {
+      "id": "6eee5c20-5305-4906-964d-affec1872b48",
+      "title": "Cola 500ml",
+      "description": "Chilled and fizzy cola.",
+      "imageUrl": "https://images.unsplash.com/photo-1600271886742-f049cd5bba3f?w=800",
+      "categoryId": "3db1fc39-ff90-4b65-8f73-b17eac7fdc84",
+      "cost": 1.75,
+      "taxPercent": 5,
+      "stock": 120,
+      "addOns": [],
+      "comboOptions": [],
+      "createdAt": "2026-03-14T06:45:31.715Z",
+      "updatedAt": "2026-03-14T06:45:31.715Z"
+    },
+    {
+      "id": "838d05e1-afbe-4b38-af9b-e60a9220c8bb",
+      "title": "Garlic Bread",
+      "description": "Buttery bread with garlic herb topping.",
+      "imageUrl": "https://images.unsplash.com/photo-1546549032-9571cd6b27df?w=800",
+      "categoryId": "76e39554-fb6e-410e-9d5c-01f9c5dc8cf8",
+      "cost": 3.5,
+      "taxPercent": 5,
+      "stock": 40,
+      "addOns": [
+        {
+          "name": "Cheese Dip",
+          "price": 0.8
+        }
+      ],
+      "comboOptions": [],
+      "createdAt": "2026-03-14T06:45:31.715Z",
+      "updatedAt": "2026-03-14T06:45:31.715Z"
+    }
+  ],
+  "stockHistory": [
+    {
+      "id": "81d74d51-b91a-49a1-9024-9a2e07832666",
+      "productId": "e7732d6c-6250-4b34-998f-e9da0db3accb",
+      "before": 0,
+      "after": 60,
+      "delta": 60,
+      "reason": "SEED_DATA",
+      "referenceId": null,
+      "changedBy": "c20ee75f-7fec-4337-9424-4985ca2956ac",
+      "changedAt": "2026-03-14T06:45:31.715Z"
+    },
+    {
+      "id": "cf640f4c-027d-4dc6-b81a-51a47ea29ea6",
+      "productId": "8d68b736-4564-4661-b174-469610d6412c",
+      "before": 0,
+      "after": 80,
+      "delta": 80,
+      "reason": "SEED_DATA",
+      "referenceId": null,
+      "changedBy": "c20ee75f-7fec-4337-9424-4985ca2956ac",
+      "changedAt": "2026-03-14T06:45:31.715Z"
+    },
+    {
+      "id": "95580521-53fa-452e-b33b-723cdac628d2",
+      "productId": "6eee5c20-5305-4906-964d-affec1872b48",
+      "before": 0,
+      "after": 120,
+      "delta": 120,
+      "reason": "SEED_DATA",
+      "referenceId": null,
+      "changedBy": "c20ee75f-7fec-4337-9424-4985ca2956ac",
+      "changedAt": "2026-03-14T06:45:31.715Z"
+    },
+    {
+      "id": "5fa58d89-f570-4321-b866-8a8aae393951",
+      "productId": "838d05e1-afbe-4b38-af9b-e60a9220c8bb",
+      "before": 0,
+      "after": 40,
+      "delta": 40,
+      "reason": "SEED_DATA",
+      "referenceId": null,
+      "changedBy": "c20ee75f-7fec-4337-9424-4985ca2956ac",
+      "changedAt": "2026-03-14T06:45:31.715Z"
+    }
+  ],
+  "orders": [],
+  "notifications": []
+}
